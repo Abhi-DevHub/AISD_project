@@ -1,0 +1,27 @@
+{
+  "input_path": "MASTER_DATASET.csv",
+  "output_path": "data\\processed\\merged_data.csv",
+  "rows_input": 105213,
+  "rows_output": 105216,
+  "regions": [
+    "AU",
+    "DE",
+    "GB",
+    "SE"
+  ],
+  "datetime_min": "2023-01-01 00:00:00",
+  "datetime_max": "2025-12-31 23:00:00",
+  "missing_target_filled": 3,
+  "feature_columns": [
+    "temperature_2m",
+    "cloud_cover",
+    "wind_speed_10m",
+    "shortwave_radiation",
+    "hour",
+    "day_of_week",
+    "month",
+    "hour_sin",
+    "hour_cos",
+    "is_weekend"
+  ]
+}

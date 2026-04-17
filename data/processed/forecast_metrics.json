@@ -1,0 +1,10 @@
+{
+  "MAE": 34.88867033312719,
+  "RMSE": 53.016656784858434,
+  "split_date": "2025-01-01",
+  "train_rows": 70176,
+  "test_rows": 35040,
+  "model": "tft",
+  "regions_evaluated": 4,
+  "prediction_length": 24
+}

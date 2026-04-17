@@ -1,0 +1,12 @@
+{
+  "prepared_data": "data\\processed\\paper_outputs\\MASTER_DATASET_prepared.csv",
+  "cleaned_data": "data\\processed\\paper_outputs\\MASTER_DATASET_clean.csv",
+  "split_summary": "data\\processed\\paper_outputs\\metrics\\split_summary.csv",
+  "test_metrics": "data\\processed\\paper_outputs\\metrics\\test_metrics.csv",
+  "per_region_metrics": "data\\processed\\paper_outputs\\metrics\\per_region_test_metrics.csv",
+  "realtime_metrics": "data\\processed\\paper_outputs\\metrics\\realtime_metrics.csv",
+  "paper_region_summary": "data\\processed\\paper_outputs\\metrics\\paper_region_summary.csv",
+  "paper_overall_summary": "data\\processed\\paper_outputs\\metrics\\paper_overall_summary.csv",
+  "best_checkpoint": "D:\\SEM 6\\AISD_PROJECT\\data\\processed\\paper_outputs\\checkpoints\\tft-best.ckpt",
+  "final_checkpoint": "data\\processed\\paper_outputs\\models\\tft_final_checkpoint.ckpt"
+}

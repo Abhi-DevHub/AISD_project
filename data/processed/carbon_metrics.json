@@ -1,0 +1,8 @@
+{
+  "total_immediate": 169367.5037127388,
+  "total_random": 190066.44546161412,
+  "total_optimized": 128606.820187283,
+  "savings_vs_immediate_pct": 24.066413350809775,
+  "savings_vs_random_pct": 32.335862926811835,
+  "avg_delay": 5.7
+}
